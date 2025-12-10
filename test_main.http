@@ -1,0 +1,38 @@
+# Test your FastAPI endpoints
+
+### Root endpoint
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+### Upload a file
+POST http://127.0.0.1:8000/files/upload
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="test.pdf"
+Content-Type: application/pdf
+
+< ./test.pdf
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###
+
+### Get all files
+GET http://127.0.0.1:8000/files
+Accept: application/json
+
+###
+
+### Analyze file (replace {file_id} with actual id)
+POST http://127.0.0.1:8000/files/1/analyze
+Accept: application/json
+
+###
+
+### Get analysis result (replace {file_id} with actual id)
+GET http://127.0.0.1:8000/files/1/analysis
+Accept: application/json
+
+###
