@@ -189,3 +189,4 @@ pip install openai
 - ReDoc: http://localhost:8000/redoc
 
 
+# FastAPI
